@@ -23,7 +23,6 @@ public class SecurityConfig {
                 .authorizeHttpRequests(auth -> auth
                         .requestMatchers(
                                 "/swagger-ui/**",
-                                "/v3/api-docs/**",
                                 "/h2-console/**"
                         ).permitAll()
                         .anyRequest().permitAll() //For now
