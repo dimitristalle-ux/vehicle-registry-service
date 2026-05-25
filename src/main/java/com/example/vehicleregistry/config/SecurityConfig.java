@@ -25,7 +25,7 @@ public class SecurityConfig {
                                 "/swagger-ui/**",
                                 "/h2-console/**"
                         ).permitAll()
-                        .anyRequest().permitAll() //For now
+                        .anyRequest().permitAll() // Dabar viskas atidaryta tik dėl šios užduoties.
                 )
                 .build();
     }
